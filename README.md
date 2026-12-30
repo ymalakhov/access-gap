@@ -38,7 +38,7 @@
 | [subway_stations.csv](https://raw.githubusercontent.com/masters24-cloud/set-python-hackathon-data/main/subway_stations.csv) | 496 | 496 |
 | [population_by_zip.csv](https://raw.githubusercontent.com/masters24-cloud/set-python-hackathon-data/main/population_by_zip.csv) | 178 | 177 |
 
-Для перевірки одиниць площі використано офіційні сторінки NYC Parks [Plimpton Playground (X148A2)](https://nycgovparks.org/parks/X148A2) та [John V. Lindsay East River Park (M144)](https://nycgovparks.org/parks/east-river-park). Картографічна підкладка — OpenStreetMap. Додаткові набори даних не завантажувалися. Файл ресторанів не входить до трьох таблиць, необхідних для цього індексу.
+Для перевірки одиниць площі використано офіційні сторінки NYC Parks [Plimpton Playground (X148A2)](https://nycgovparks.org/parks/X148A2) та [John V. Lindsay East River Park (M144)](https://nycgovparks.org/parks/east-river-park). Картографічна підкладка — Esri World Street Map. Додаткові набори даних не завантажувалися. Файл ресторанів не входить до трьох таблиць, необхідних для цього індексу.
 
 ## Якість даних та очищення
 

@@ -16,7 +16,7 @@
             <meta name="viewport" content="width=device-width,
                 initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
             <style>
-                #map_76bb0a7c275dd1dbb6b64c57d856ab7a {
+                #map_816d9b58311cc8ca48015631c7aae9ff {
                     position: relative;
                     width: 100.0vw;
                     height: 100.0vh;
@@ -265,14 +265,14 @@
 Лінії — прямі відстані. Натисніть на ZIP, щоб побачити індекс і населення.
 </div>
     
-            <div class="folium-map" id="map_76bb0a7c275dd1dbb6b64c57d856ab7a" ></div>
+            <div class="folium-map" id="map_816d9b58311cc8ca48015631c7aae9ff" ></div>
         
 </body>
 <script>
     
     
-            var map_76bb0a7c275dd1dbb6b64c57d856ab7a = L.map(
-                "map_76bb0a7c275dd1dbb6b64c57d856ab7a",
+            var map_816d9b58311cc8ca48015631c7aae9ff = L.map(
+                "map_816d9b58311cc8ca48015631c7aae9ff",
                 {
                     center: [40.7099252, -73.73719859999999],
                     crs: L.CRS.EPSG3857,
@@ -284,20 +284,20 @@
 
                 }
             );
-            L.control.scale().addTo(map_76bb0a7c275dd1dbb6b64c57d856ab7a);
+            L.control.scale().addTo(map_816d9b58311cc8ca48015631c7aae9ff);
 
             
 
         
     
-            var tile_layer_7213717dba3ac035b94a661324cc0dc7 = L.tileLayer(
-                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+            var tile_layer_f3eda157ea3bd5b8b9f4ff7e7f4b0100 = L.tileLayer(
+                "https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}",
                 {
   "minZoom": 0,
-  "maxZoom": 19,
-  "maxNativeZoom": 19,
+  "maxZoom": 18,
+  "maxNativeZoom": 18,
   "noWrap": false,
-  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "attribution": "Tiles \u0026copy; Esri \u0026mdash; Source: Esri, DeLorme, NAVTEQ, USGS, Intermap, iPC, NRCAN, Esri Japan, METI, Esri China (Hong Kong), Esri (Thailand), TomTom, 2012",
   "subdomains": "abc",
   "detectRetina": false,
   "tms": false,
@@ -307,17 +307,17 @@
             );
         
     
-            tile_layer_7213717dba3ac035b94a661324cc0dc7.addTo(map_76bb0a7c275dd1dbb6b64c57d856ab7a);
+            tile_layer_f3eda157ea3bd5b8b9f4ff7e7f4b0100.addTo(map_816d9b58311cc8ca48015631c7aae9ff);
         
     
-            var feature_group_127d483763448b0be0443e1769fa0d6c = L.featureGroup(
+            var feature_group_4e682337597a1a1763a82762b732b353 = L.featureGroup(
                 [],
                 {
 }
             );
         
     
-            var poly_line_75255fe8d2aa7ec7ebe6bd6166b39791 = L.polyline(
+            var poly_line_5cd90b65a3bd38ff99bc162b12242ab1 = L.polyline(
                 [[40.748068, -73.710906], [40.712646, -73.783817]],
                 {
   "stroke": true,
@@ -336,10 +336,10 @@
   "smoothFactor": 1.0,
   "noClip": false,
 }
-            ).addTo(feature_group_127d483763448b0be0443e1769fa0d6c);
+            ).addTo(feature_group_4e682337597a1a1763a82762b732b353);
         
     
-            poly_line_75255fe8d2aa7ec7ebe6bd6166b39791.bindTooltip(
+            poly_line_5cd90b65a3bd38ff99bc162b12242ab1.bindTooltip(
                 `<div>
                      Метро: 7.30 км
                  </div>`,
@@ -349,7 +349,7 @@
             );
         
     
-            var circle_marker_e7a102f1f5e3bc24b58861c3118def59 = L.circleMarker(
+            var circle_marker_8a15efbcc92b3c5517511fb0037e10cc = L.circleMarker(
                 [40.712646, -73.783817],
                 {
   "stroke": true,
@@ -367,10 +367,10 @@
   "bubblingMouseEvents": true,
   "radius": 6,
 }
-            ).addTo(feature_group_127d483763448b0be0443e1769fa0d6c);
+            ).addTo(feature_group_4e682337597a1a1763a82762b732b353);
         
     
-            circle_marker_e7a102f1f5e3bc24b58861c3118def59.bindTooltip(
+            circle_marker_8a15efbcc92b3c5517511fb0037e10cc.bindTooltip(
                 `<div>
                      Jamaica-179 St
                  </div>`,
@@ -380,7 +380,7 @@
             );
         
     
-            var poly_line_c1efb4dda46751b336a4078aa2267c2e = L.polyline(
+            var poly_line_955a3883a4e166fc0965ddcbff66bad4 = L.polyline(
                 [[40.713969, -73.733316], [40.712646, -73.783817]],
                 {
   "stroke": true,
@@ -399,10 +399,10 @@
   "smoothFactor": 1.0,
   "noClip": false,
 }
-            ).addTo(feature_group_127d483763448b0be0443e1769fa0d6c);
+            ).addTo(feature_group_4e682337597a1a1763a82762b732b353);
         
     
-            poly_line_c1efb4dda46751b336a4078aa2267c2e.bindTooltip(
+            poly_line_955a3883a4e166fc0965ddcbff66bad4.bindTooltip(
                 `<div>
                      Метро: 4.26 км
                  </div>`,
@@ -412,7 +412,7 @@
             );
         
     
-            var circle_marker_71bb99f108531de58e26887712025fc9 = L.circleMarker(
+            var circle_marker_45d6e5878cc453151cdbd34948b879d4 = L.circleMarker(
                 [40.712646, -73.783817],
                 {
   "stroke": true,
@@ -430,10 +430,10 @@
   "bubblingMouseEvents": true,
   "radius": 6,
 }
-            ).addTo(feature_group_127d483763448b0be0443e1769fa0d6c);
+            ).addTo(feature_group_4e682337597a1a1763a82762b732b353);
         
     
-            circle_marker_71bb99f108531de58e26887712025fc9.bindTooltip(
+            circle_marker_45d6e5878cc453151cdbd34948b879d4.bindTooltip(
                 `<div>
                      Jamaica-179 St
                  </div>`,
@@ -443,7 +443,7 @@
             );
         
     
-            var poly_line_dd51cd14dd3be90e73af99ca4e5bef91 = L.polyline(
+            var poly_line_b6c8e6ba683664e8ff8afc46aedb221d = L.polyline(
                 [[40.656864, -73.783385], [40.660476, -73.830301]],
                 {
   "stroke": true,
@@ -462,10 +462,10 @@
   "smoothFactor": 1.0,
   "noClip": false,
 }
-            ).addTo(feature_group_127d483763448b0be0443e1769fa0d6c);
+            ).addTo(feature_group_4e682337597a1a1763a82762b732b353);
         
     
-            poly_line_dd51cd14dd3be90e73af99ca4e5bef91.bindTooltip(
+            poly_line_b6c8e6ba683664e8ff8afc46aedb221d.bindTooltip(
                 `<div>
                      Метро: 3.98 км
                  </div>`,
@@ -475,7 +475,7 @@
             );
         
     
-            var circle_marker_7014f6946bc760f04627f752400516ec = L.circleMarker(
+            var circle_marker_95dcbc345ff03bdd441b4aa96bfab93b = L.circleMarker(
                 [40.660476, -73.830301],
                 {
   "stroke": true,
@@ -493,10 +493,10 @@
   "bubblingMouseEvents": true,
   "radius": 6,
 }
-            ).addTo(feature_group_127d483763448b0be0443e1769fa0d6c);
+            ).addTo(feature_group_4e682337597a1a1763a82762b732b353);
         
     
-            circle_marker_7014f6946bc760f04627f752400516ec.bindTooltip(
+            circle_marker_95dcbc345ff03bdd441b4aa96bfab93b.bindTooltip(
                 `<div>
                      Howard Beach-JFK Airport
                  </div>`,
@@ -506,7 +506,7 @@
             );
         
     
-            var poly_line_abf8d08ec92d392b700374ebc2d799fc = L.polyline(
+            var poly_line_6622bb9dc0fb3a620780299a93aab9cf = L.polyline(
                 [[40.73652, -73.722382], [40.712646, -73.783817]],
                 {
   "stroke": true,
@@ -525,10 +525,10 @@
   "smoothFactor": 1.0,
   "noClip": false,
 }
-            ).addTo(feature_group_127d483763448b0be0443e1769fa0d6c);
+            ).addTo(feature_group_4e682337597a1a1763a82762b732b353);
         
     
-            poly_line_abf8d08ec92d392b700374ebc2d799fc.bindTooltip(
+            poly_line_6622bb9dc0fb3a620780299a93aab9cf.bindTooltip(
                 `<div>
                      Метро: 5.82 км
                  </div>`,
@@ -538,7 +538,7 @@
             );
         
     
-            var circle_marker_1d5b6f35f9f7f4cf8a0ec02fb94942d2 = L.circleMarker(
+            var circle_marker_5faf0dd2b80486535276939ab743b190 = L.circleMarker(
                 [40.712646, -73.783817],
                 {
   "stroke": true,
@@ -556,10 +556,10 @@
   "bubblingMouseEvents": true,
   "radius": 6,
 }
-            ).addTo(feature_group_127d483763448b0be0443e1769fa0d6c);
+            ).addTo(feature_group_4e682337597a1a1763a82762b732b353);
         
     
-            circle_marker_1d5b6f35f9f7f4cf8a0ec02fb94942d2.bindTooltip(
+            circle_marker_5faf0dd2b80486535276939ab743b190.bindTooltip(
                 `<div>
                      Jamaica-179 St
                  </div>`,
@@ -569,7 +569,7 @@
             );
         
     
-            var poly_line_310e2a1802e0dfeba0113de50f27c8da = L.polyline(
+            var poly_line_b91124242a42342e58ae5f5073ba3a86 = L.polyline(
                 [[40.694205, -73.736004], [40.712646, -73.783817]],
                 {
   "stroke": true,
@@ -588,10 +588,10 @@
   "smoothFactor": 1.0,
   "noClip": false,
 }
-            ).addTo(feature_group_127d483763448b0be0443e1769fa0d6c);
+            ).addTo(feature_group_4e682337597a1a1763a82762b732b353);
         
     
-            poly_line_310e2a1802e0dfeba0113de50f27c8da.bindTooltip(
+            poly_line_b91124242a42342e58ae5f5073ba3a86.bindTooltip(
                 `<div>
                      Метро: 4.52 км
                  </div>`,
@@ -601,7 +601,7 @@
             );
         
     
-            var circle_marker_961676344e7c86ee6c61a96e1e9a27da = L.circleMarker(
+            var circle_marker_14937c3d51fe9d03687d1c0ef03dcf79 = L.circleMarker(
                 [40.712646, -73.783817],
                 {
   "stroke": true,
@@ -619,10 +619,10 @@
   "bubblingMouseEvents": true,
   "radius": 6,
 }
-            ).addTo(feature_group_127d483763448b0be0443e1769fa0d6c);
+            ).addTo(feature_group_4e682337597a1a1763a82762b732b353);
         
     
-            circle_marker_961676344e7c86ee6c61a96e1e9a27da.bindTooltip(
+            circle_marker_14937c3d51fe9d03687d1c0ef03dcf79.bindTooltip(
                 `<div>
                      Jamaica-179 St
                  </div>`,
@@ -632,17 +632,17 @@
             );
         
     
-            feature_group_127d483763448b0be0443e1769fa0d6c.addTo(map_76bb0a7c275dd1dbb6b64c57d856ab7a);
+            feature_group_4e682337597a1a1763a82762b732b353.addTo(map_816d9b58311cc8ca48015631c7aae9ff);
         
     
-            var feature_group_64b99060d283d7a83515bf80475c2ae9 = L.featureGroup(
+            var feature_group_bcdcd9b87309f0cb42ab10e14b5206fd = L.featureGroup(
                 [],
                 {
 }
             );
         
     
-            var poly_line_69fd485eb44eee8e148b98b87ec27d12 = L.polyline(
+            var poly_line_3cd39c984ff9b9b406919d2348cef45b = L.polyline(
                 [[40.748068, -73.710906], [40.75361, -73.746864]],
                 {
   "stroke": true,
@@ -661,10 +661,10 @@
   "smoothFactor": 1.0,
   "noClip": false,
 }
-            ).addTo(feature_group_64b99060d283d7a83515bf80475c2ae9);
+            ).addTo(feature_group_bcdcd9b87309f0cb42ab10e14b5206fd);
         
     
-            poly_line_69fd485eb44eee8e148b98b87ec27d12.bindTooltip(
+            poly_line_3cd39c984ff9b9b406919d2348cef45b.bindTooltip(
                 `<div>
                      Парк: 3.09 км
                  </div>`,
@@ -674,7 +674,7 @@
             );
         
     
-            var circle_marker_06a065fdb5a9045f2252bc09eb2e8a8e = L.circleMarker(
+            var circle_marker_9b5ff6ce5a033e52e7dde1b3e34c5f45 = L.circleMarker(
                 [40.75361, -73.746864],
                 {
   "stroke": true,
@@ -692,10 +692,10 @@
   "bubblingMouseEvents": true,
   "radius": 6,
 }
-            ).addTo(feature_group_64b99060d283d7a83515bf80475c2ae9);
+            ).addTo(feature_group_bcdcd9b87309f0cb42ab10e14b5206fd);
         
     
-            circle_marker_06a065fdb5a9045f2252bc09eb2e8a8e.bindTooltip(
+            circle_marker_9b5ff6ce5a033e52e7dde1b3e34c5f45.bindTooltip(
                 `<div>
                      Alley Pond Park
                  </div>`,
@@ -705,7 +705,7 @@
             );
         
     
-            var poly_line_15282a5d9919c1c11c0903d809719b9b = L.polyline(
+            var poly_line_61713f7904477887b6c8bc30044eea0e = L.polyline(
                 [[40.713969, -73.733316], [40.737019, -73.753577]],
                 {
   "stroke": true,
@@ -724,10 +724,10 @@
   "smoothFactor": 1.0,
   "noClip": false,
 }
-            ).addTo(feature_group_64b99060d283d7a83515bf80475c2ae9);
+            ).addTo(feature_group_bcdcd9b87309f0cb42ab10e14b5206fd);
         
     
-            poly_line_15282a5d9919c1c11c0903d809719b9b.bindTooltip(
+            poly_line_61713f7904477887b6c8bc30044eea0e.bindTooltip(
                 `<div>
                      Парк: 3.08 км
                  </div>`,
@@ -737,7 +737,7 @@
             );
         
     
-            var circle_marker_70be15b67d78dfdb724e969d80bdbfd5 = L.circleMarker(
+            var circle_marker_4d428c3524ea832ec3b817581b99a65c = L.circleMarker(
                 [40.737019, -73.753577],
                 {
   "stroke": true,
@@ -755,10 +755,10 @@
   "bubblingMouseEvents": true,
   "radius": 6,
 }
-            ).addTo(feature_group_64b99060d283d7a83515bf80475c2ae9);
+            ).addTo(feature_group_bcdcd9b87309f0cb42ab10e14b5206fd);
         
     
-            circle_marker_70be15b67d78dfdb724e969d80bdbfd5.bindTooltip(
+            circle_marker_4d428c3524ea832ec3b817581b99a65c.bindTooltip(
                 `<div>
                      Motor Parkway
                  </div>`,
@@ -768,7 +768,7 @@
             );
         
     
-            var poly_line_cc3aaf9b48925b5b7f7de3f85b2c39f7 = L.polyline(
+            var poly_line_82e7ca2403a85cdb8450e711c9658309 = L.polyline(
                 [[40.656864, -73.783385], [40.661314, -73.761948]],
                 {
   "stroke": true,
@@ -787,10 +787,10 @@
   "smoothFactor": 1.0,
   "noClip": false,
 }
-            ).addTo(feature_group_64b99060d283d7a83515bf80475c2ae9);
+            ).addTo(feature_group_bcdcd9b87309f0cb42ab10e14b5206fd);
         
     
-            poly_line_cc3aaf9b48925b5b7f7de3f85b2c39f7.bindTooltip(
+            poly_line_82e7ca2403a85cdb8450e711c9658309.bindTooltip(
                 `<div>
                      Парк: 1.87 км
                  </div>`,
@@ -800,7 +800,7 @@
             );
         
     
-            var circle_marker_564f90ede570dcc8f157f439de06aaf7 = L.circleMarker(
+            var circle_marker_f54b8822e7ef58642d436416e7b19382 = L.circleMarker(
                 [40.661314, -73.761948],
                 {
   "stroke": true,
@@ -818,10 +818,10 @@
   "bubblingMouseEvents": true,
   "radius": 6,
 }
-            ).addTo(feature_group_64b99060d283d7a83515bf80475c2ae9);
+            ).addTo(feature_group_bcdcd9b87309f0cb42ab10e14b5206fd);
         
     
-            circle_marker_564f90ede570dcc8f157f439de06aaf7.bindTooltip(
+            circle_marker_f54b8822e7ef58642d436416e7b19382.bindTooltip(
                 `<div>
                      Springfield Park
                  </div>`,
@@ -831,7 +831,7 @@
             );
         
     
-            var poly_line_f33c6a14caf33d463f476ed699a3de3f = L.polyline(
+            var poly_line_442e32c94e5c3104b2f134fedbca35a6 = L.polyline(
                 [[40.73652, -73.722382], [40.737019, -73.753577]],
                 {
   "stroke": true,
@@ -850,10 +850,10 @@
   "smoothFactor": 1.0,
   "noClip": false,
 }
-            ).addTo(feature_group_64b99060d283d7a83515bf80475c2ae9);
+            ).addTo(feature_group_bcdcd9b87309f0cb42ab10e14b5206fd);
         
     
-            poly_line_f33c6a14caf33d463f476ed699a3de3f.bindTooltip(
+            poly_line_442e32c94e5c3104b2f134fedbca35a6.bindTooltip(
                 `<div>
                      Парк: 2.63 км
                  </div>`,
@@ -863,7 +863,7 @@
             );
         
     
-            var circle_marker_661168683935db1df3d8ac4810491187 = L.circleMarker(
+            var circle_marker_c652abb47095e68932f6b8a5f1eb8d95 = L.circleMarker(
                 [40.737019, -73.753577],
                 {
   "stroke": true,
@@ -881,10 +881,10 @@
   "bubblingMouseEvents": true,
   "radius": 6,
 }
-            ).addTo(feature_group_64b99060d283d7a83515bf80475c2ae9);
+            ).addTo(feature_group_bcdcd9b87309f0cb42ab10e14b5206fd);
         
     
-            circle_marker_661168683935db1df3d8ac4810491187.bindTooltip(
+            circle_marker_c652abb47095e68932f6b8a5f1eb8d95.bindTooltip(
                 `<div>
                      Motor Parkway
                  </div>`,
@@ -894,7 +894,7 @@
             );
         
     
-            var poly_line_2eb3f1589ebb7416f7c0468e651fe991 = L.polyline(
+            var poly_line_f8ed260ebdf9fa618bbf609776996904 = L.polyline(
                 [[40.694205, -73.736004], [40.687701, -73.771947]],
                 {
   "stroke": true,
@@ -913,10 +913,10 @@
   "smoothFactor": 1.0,
   "noClip": false,
 }
-            ).addTo(feature_group_64b99060d283d7a83515bf80475c2ae9);
+            ).addTo(feature_group_bcdcd9b87309f0cb42ab10e14b5206fd);
         
     
-            poly_line_2eb3f1589ebb7416f7c0468e651fe991.bindTooltip(
+            poly_line_f8ed260ebdf9fa618bbf609776996904.bindTooltip(
                 `<div>
                      Парк: 3.12 км
                  </div>`,
@@ -926,7 +926,7 @@
             );
         
     
-            var circle_marker_11fc544dfd26e1b87c4667d95e766852 = L.circleMarker(
+            var circle_marker_9997af39d36f5e46b88ec503fd82bbe6 = L.circleMarker(
                 [40.687701, -73.771947],
                 {
   "stroke": true,
@@ -944,10 +944,10 @@
   "bubblingMouseEvents": true,
   "radius": 6,
 }
-            ).addTo(feature_group_64b99060d283d7a83515bf80475c2ae9);
+            ).addTo(feature_group_bcdcd9b87309f0cb42ab10e14b5206fd);
         
     
-            circle_marker_11fc544dfd26e1b87c4667d95e766852.bindTooltip(
+            circle_marker_9997af39d36f5e46b88ec503fd82bbe6.bindTooltip(
                 `<div>
                      Roy Wilkins Recreation Center
                  </div>`,
@@ -957,24 +957,24 @@
             );
         
     
-            feature_group_64b99060d283d7a83515bf80475c2ae9.addTo(map_76bb0a7c275dd1dbb6b64c57d856ab7a);
+            feature_group_bcdcd9b87309f0cb42ab10e14b5206fd.addTo(map_816d9b58311cc8ca48015631c7aae9ff);
         
     
-            var feature_group_fef23c1539188a991d3391f2adcd6410 = L.featureGroup(
+            var feature_group_6ae6739f42870e637c2336cb23b1fd59 = L.featureGroup(
                 [],
                 {
 }
             );
         
     
-            var marker_5db8222cb99a6f64d23750fd7fa7f594 = L.marker(
+            var marker_b1c0c41c22824b99af0ac1c6eedb8fd0 = L.marker(
                 [40.748068, -73.710906],
                 {
 }
-            ).addTo(feature_group_fef23c1539188a991d3391f2adcd6410);
+            ).addTo(feature_group_6ae6739f42870e637c2336cb23b1fd59);
         
     
-            var div_icon_d2f1a6dd728d6bb3e345f4862a7493b8 = L.divIcon({
+            var div_icon_2e98eaac2d8b7f97bd2aa2076e18c22a = L.divIcon({
   "html": "\u003cdiv style=\"background:#B74E36;color:white;border:2px solid white;border-radius:50%;width:34px;height:34px;line-height:30px;text-align:center;font-size:15px;font-weight:bold;box-shadow:0 1px 5px #555\"\u003e1\u003c/div\u003e",
   "iconSize": [36, 36],
   "iconAnchor": [18, 18],
@@ -982,7 +982,7 @@
 });
         
     
-        var popup_2237c0054980a80e47ede796eaad980f = L.popup({
+        var popup_aad7a621e53a2385115e4d8a70d70088 = L.popup({
   "maxWidth": 310,
 });
 
@@ -991,15 +991,15 @@
         
         
         
-            var html_3acbdbc56887461d19b7ec8e8601a7a1 = $(`<div id="html_3acbdbc56887461d19b7ec8e8601a7a1" style="width: 100.0%; height: 100.0%;"><div style='width:280px;font-size:13px'><b>#1 · ZIP 11004 (Queens)</b><br>Індекс: <b>372.3</b><br>Населення: 36,140 (медіана району)<br>Метро: 7.30 км — Jamaica-179 St<br>Парк: 3.09 км — Alley Pond Park (635.5 акрів)</div></div>`)[0];
+            var html_b76e49941fabe2a907ab36a4380dd4a6 = $(`<div id="html_b76e49941fabe2a907ab36a4380dd4a6" style="width: 100.0%; height: 100.0%;"><div style='width:280px;font-size:13px'><b>#1 · ZIP 11004 (Queens)</b><br>Індекс: <b>372.3</b><br>Населення: 36,140 (медіана району)<br>Метро: 7.30 км — Jamaica-179 St<br>Парк: 3.09 км — Alley Pond Park (635.5 акрів)</div></div>`)[0];
             
-                popup_2237c0054980a80e47ede796eaad980f.setContent(html_3acbdbc56887461d19b7ec8e8601a7a1);
+                popup_aad7a621e53a2385115e4d8a70d70088.setContent(html_b76e49941fabe2a907ab36a4380dd4a6);
             
         
         
         
 
-        marker_5db8222cb99a6f64d23750fd7fa7f594.bindPopup(popup_2237c0054980a80e47ede796eaad980f)
+        marker_b1c0c41c22824b99af0ac1c6eedb8fd0.bindPopup(popup_aad7a621e53a2385115e4d8a70d70088)
         ;
 
         
@@ -1007,7 +1007,7 @@
         
     
     
-            marker_5db8222cb99a6f64d23750fd7fa7f594.bindTooltip(
+            marker_b1c0c41c22824b99af0ac1c6eedb8fd0.bindTooltip(
                 `<div>
                      #1 · ZIP 11004 | індекс 372.3
                  </div>`,
@@ -1018,7 +1018,7 @@
         
     
                 {
-                    const element = marker_5db8222cb99a6f64d23750fd7fa7f594.getElement();
+                    const element = marker_b1c0c41c22824b99af0ac1c6eedb8fd0.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -1026,17 +1026,17 @@
                         element.style.marginTop = "";
                     }
                 }
-                marker_5db8222cb99a6f64d23750fd7fa7f594.setIcon(div_icon_d2f1a6dd728d6bb3e345f4862a7493b8);
+                marker_b1c0c41c22824b99af0ac1c6eedb8fd0.setIcon(div_icon_2e98eaac2d8b7f97bd2aa2076e18c22a);
             
     
-            var marker_a69ffa5fc6a34561731b88743d550425 = L.marker(
+            var marker_30dbe5fab924af3db97afdc50e83a0bb = L.marker(
                 [40.713969, -73.733316],
                 {
 }
-            ).addTo(feature_group_fef23c1539188a991d3391f2adcd6410);
+            ).addTo(feature_group_6ae6739f42870e637c2336cb23b1fd59);
         
     
-            var div_icon_1ce207fe7c152ea94c7ece3035be697f = L.divIcon({
+            var div_icon_d48c3023dc047b9d60c4b736c565dd59 = L.divIcon({
   "html": "\u003cdiv style=\"background:#B74E36;color:white;border:2px solid white;border-radius:50%;width:34px;height:34px;line-height:30px;text-align:center;font-size:15px;font-weight:bold;box-shadow:0 1px 5px #555\"\u003e2\u003c/div\u003e",
   "iconSize": [36, 36],
   "iconAnchor": [18, 18],
@@ -1044,7 +1044,7 @@
 });
         
     
-        var popup_13c0b315e43b03fab24259ed24ed39f6 = L.popup({
+        var popup_2fd070d73aa4cbb1b389838d14c34d42 = L.popup({
   "maxWidth": 310,
 });
 
@@ -1053,15 +1053,15 @@
         
         
         
-            var html_8d77dff14b1f7021f649cca7427624ff = $(`<div id="html_8d77dff14b1f7021f649cca7427624ff" style="width: 100.0%; height: 100.0%;"><div style='width:280px;font-size:13px'><b>#2 · ZIP 11429 (Queens)</b><br>Індекс: <b>290.3</b><br>Населення: 31,780<br>Метро: 4.26 км — Jamaica-179 St<br>Парк: 3.08 км — Motor Parkway (13.9 акрів)</div></div>`)[0];
+            var html_5cc84b2f8a6f726df287cfd4003b015a = $(`<div id="html_5cc84b2f8a6f726df287cfd4003b015a" style="width: 100.0%; height: 100.0%;"><div style='width:280px;font-size:13px'><b>#2 · ZIP 11429 (Queens)</b><br>Індекс: <b>290.3</b><br>Населення: 31,780<br>Метро: 4.26 км — Jamaica-179 St<br>Парк: 3.08 км — Motor Parkway (13.9 акрів)</div></div>`)[0];
             
-                popup_13c0b315e43b03fab24259ed24ed39f6.setContent(html_8d77dff14b1f7021f649cca7427624ff);
+                popup_2fd070d73aa4cbb1b389838d14c34d42.setContent(html_5cc84b2f8a6f726df287cfd4003b015a);
             
         
         
         
 
-        marker_a69ffa5fc6a34561731b88743d550425.bindPopup(popup_13c0b315e43b03fab24259ed24ed39f6)
+        marker_30dbe5fab924af3db97afdc50e83a0bb.bindPopup(popup_2fd070d73aa4cbb1b389838d14c34d42)
         ;
 
         
@@ -1069,7 +1069,7 @@
         
     
     
-            marker_a69ffa5fc6a34561731b88743d550425.bindTooltip(
+            marker_30dbe5fab924af3db97afdc50e83a0bb.bindTooltip(
                 `<div>
                      #2 · ZIP 11429 | індекс 290.3
                  </div>`,
@@ -1080,7 +1080,7 @@
         
     
                 {
-                    const element = marker_a69ffa5fc6a34561731b88743d550425.getElement();
+                    const element = marker_30dbe5fab924af3db97afdc50e83a0bb.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -1088,17 +1088,17 @@
                         element.style.marginTop = "";
                     }
                 }
-                marker_a69ffa5fc6a34561731b88743d550425.setIcon(div_icon_1ce207fe7c152ea94c7ece3035be697f);
+                marker_30dbe5fab924af3db97afdc50e83a0bb.setIcon(div_icon_d48c3023dc047b9d60c4b736c565dd59);
             
     
-            var marker_d69be02c2d57e2f3045c392b67e85840 = L.marker(
+            var marker_e9e2cd4e3eea14ced702b4a93c1e9a59 = L.marker(
                 [40.656864, -73.783385],
                 {
 }
-            ).addTo(feature_group_fef23c1539188a991d3391f2adcd6410);
+            ).addTo(feature_group_6ae6739f42870e637c2336cb23b1fd59);
         
     
-            var div_icon_0a111951cd1ef5e900deb0eb107d7140 = L.divIcon({
+            var div_icon_df2e1bf3d8f05ac7a2f59ea0cd4ad361 = L.divIcon({
   "html": "\u003cdiv style=\"background:#B74E36;color:white;border:2px solid white;border-radius:50%;width:34px;height:34px;line-height:30px;text-align:center;font-size:15px;font-weight:bold;box-shadow:0 1px 5px #555\"\u003e3\u003c/div\u003e",
   "iconSize": [36, 36],
   "iconAnchor": [18, 18],
@@ -1106,7 +1106,7 @@
 });
         
     
-        var popup_efd3d5ed319bca466e7e34fa21391a1a = L.popup({
+        var popup_c864d2d713eac0095063874e707b1e84 = L.popup({
   "maxWidth": 310,
 });
 
@@ -1115,15 +1115,15 @@
         
         
         
-            var html_a36b62e448ec2ffba5d42293d15254e4 = $(`<div id="html_a36b62e448ec2ffba5d42293d15254e4" style="width: 100.0%; height: 100.0%;"><div style='width:280px;font-size:13px'><b>#3 · ZIP 11434 (Queens)</b><br>Індекс: <b>285.0</b><br>Населення: 65,989<br>Метро: 3.98 км — Howard Beach-JFK Airport<br>Парк: 1.87 км — Springfield Park (23.5 акрів)</div></div>`)[0];
+            var html_3be328eeb3a044f344df4f463b58704a = $(`<div id="html_3be328eeb3a044f344df4f463b58704a" style="width: 100.0%; height: 100.0%;"><div style='width:280px;font-size:13px'><b>#3 · ZIP 11434 (Queens)</b><br>Індекс: <b>285.0</b><br>Населення: 65,989<br>Метро: 3.98 км — Howard Beach-JFK Airport<br>Парк: 1.87 км — Springfield Park (23.5 акрів)</div></div>`)[0];
             
-                popup_efd3d5ed319bca466e7e34fa21391a1a.setContent(html_a36b62e448ec2ffba5d42293d15254e4);
+                popup_c864d2d713eac0095063874e707b1e84.setContent(html_3be328eeb3a044f344df4f463b58704a);
             
         
         
         
 
-        marker_d69be02c2d57e2f3045c392b67e85840.bindPopup(popup_efd3d5ed319bca466e7e34fa21391a1a)
+        marker_e9e2cd4e3eea14ced702b4a93c1e9a59.bindPopup(popup_c864d2d713eac0095063874e707b1e84)
         ;
 
         
@@ -1131,7 +1131,7 @@
         
     
     
-            marker_d69be02c2d57e2f3045c392b67e85840.bindTooltip(
+            marker_e9e2cd4e3eea14ced702b4a93c1e9a59.bindTooltip(
                 `<div>
                      #3 · ZIP 11434 | індекс 285.0
                  </div>`,
@@ -1142,7 +1142,7 @@
         
     
                 {
-                    const element = marker_d69be02c2d57e2f3045c392b67e85840.getElement();
+                    const element = marker_e9e2cd4e3eea14ced702b4a93c1e9a59.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -1150,17 +1150,17 @@
                         element.style.marginTop = "";
                     }
                 }
-                marker_d69be02c2d57e2f3045c392b67e85840.setIcon(div_icon_0a111951cd1ef5e900deb0eb107d7140);
+                marker_e9e2cd4e3eea14ced702b4a93c1e9a59.setIcon(div_icon_df2e1bf3d8f05ac7a2f59ea0cd4ad361);
             
     
-            var marker_87a3728c8b18d3adc7175aa6557a2e45 = L.marker(
+            var marker_80ba4831a675b559058103e28c6fce38 = L.marker(
                 [40.73652, -73.722382],
                 {
 }
-            ).addTo(feature_group_fef23c1539188a991d3391f2adcd6410);
+            ).addTo(feature_group_6ae6739f42870e637c2336cb23b1fd59);
         
     
-            var div_icon_f92baf47d0a616460f3a3fc010a08538 = L.divIcon({
+            var div_icon_dc6464a28cf7fa242b3a1b2e17f4fbe4 = L.divIcon({
   "html": "\u003cdiv style=\"background:#B74E36;color:white;border:2px solid white;border-radius:50%;width:34px;height:34px;line-height:30px;text-align:center;font-size:15px;font-weight:bold;box-shadow:0 1px 5px #555\"\u003e4\u003c/div\u003e",
   "iconSize": [36, 36],
   "iconAnchor": [18, 18],
@@ -1168,7 +1168,7 @@
 });
         
     
-        var popup_a62bc02c926305b2d832813bef7fae1b = L.popup({
+        var popup_fd6a658f8ea7d1f52c77315f0d598e88 = L.popup({
   "maxWidth": 310,
 });
 
@@ -1177,15 +1177,15 @@
         
         
         
-            var html_db133baaf31e35856fb48fbbd4a4a833 = $(`<div id="html_db133baaf31e35856fb48fbbd4a4a833" style="width: 100.0%; height: 100.0%;"><div style='width:280px;font-size:13px'><b>#4 · ZIP 11426 (Queens)</b><br>Індекс: <b>279.9</b><br>Населення: 20,801<br>Метро: 5.82 км — Jamaica-179 St<br>Парк: 2.63 км — Motor Parkway (13.9 акрів)</div></div>`)[0];
+            var html_15f5ea865719356c11b60184cd2c9a9b = $(`<div id="html_15f5ea865719356c11b60184cd2c9a9b" style="width: 100.0%; height: 100.0%;"><div style='width:280px;font-size:13px'><b>#4 · ZIP 11426 (Queens)</b><br>Індекс: <b>279.9</b><br>Населення: 20,801<br>Метро: 5.82 км — Jamaica-179 St<br>Парк: 2.63 км — Motor Parkway (13.9 акрів)</div></div>`)[0];
             
-                popup_a62bc02c926305b2d832813bef7fae1b.setContent(html_db133baaf31e35856fb48fbbd4a4a833);
+                popup_fd6a658f8ea7d1f52c77315f0d598e88.setContent(html_15f5ea865719356c11b60184cd2c9a9b);
             
         
         
         
 
-        marker_87a3728c8b18d3adc7175aa6557a2e45.bindPopup(popup_a62bc02c926305b2d832813bef7fae1b)
+        marker_80ba4831a675b559058103e28c6fce38.bindPopup(popup_fd6a658f8ea7d1f52c77315f0d598e88)
         ;
 
         
@@ -1193,7 +1193,7 @@
         
     
     
-            marker_87a3728c8b18d3adc7175aa6557a2e45.bindTooltip(
+            marker_80ba4831a675b559058103e28c6fce38.bindTooltip(
                 `<div>
                      #4 · ZIP 11426 | індекс 279.9
                  </div>`,
@@ -1204,7 +1204,7 @@
         
     
                 {
-                    const element = marker_87a3728c8b18d3adc7175aa6557a2e45.getElement();
+                    const element = marker_80ba4831a675b559058103e28c6fce38.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -1212,17 +1212,17 @@
                         element.style.marginTop = "";
                     }
                 }
-                marker_87a3728c8b18d3adc7175aa6557a2e45.setIcon(div_icon_f92baf47d0a616460f3a3fc010a08538);
+                marker_80ba4831a675b559058103e28c6fce38.setIcon(div_icon_dc6464a28cf7fa242b3a1b2e17f4fbe4);
             
     
-            var marker_c8b55b4722c9a04d45a4d582c5ce2a13 = L.marker(
+            var marker_63acb572360f8d3e1ea899bc3cdeeb7a = L.marker(
                 [40.694205, -73.736004],
                 {
 }
-            ).addTo(feature_group_fef23c1539188a991d3391f2adcd6410);
+            ).addTo(feature_group_6ae6739f42870e637c2336cb23b1fd59);
         
     
-            var div_icon_4ac072898493586f5b9005df62d0ac8e = L.divIcon({
+            var div_icon_17e365d63cd162a839789d9167076fbb = L.divIcon({
   "html": "\u003cdiv style=\"background:#B74E36;color:white;border:2px solid white;border-radius:50%;width:34px;height:34px;line-height:30px;text-align:center;font-size:15px;font-weight:bold;box-shadow:0 1px 5px #555\"\u003e5\u003c/div\u003e",
   "iconSize": [36, 36],
   "iconAnchor": [18, 18],
@@ -1230,7 +1230,7 @@
 });
         
     
-        var popup_651c0aea33bf8b663aeef5a45fda10ff = L.popup({
+        var popup_eeaa073affae073eb74585e2a4d58dce = L.popup({
   "maxWidth": 310,
 });
 
@@ -1239,15 +1239,15 @@
         
         
         
-            var html_1f67726e415de0a40c9f45587f1c8be0 = $(`<div id="html_1f67726e415de0a40c9f45587f1c8be0" style="width: 100.0%; height: 100.0%;"><div style='width:280px;font-size:13px'><b>#5 · ZIP 11411 (Queens)</b><br>Індекс: <b>269.0</b><br>Населення: 20,930<br>Метро: 4.52 км — Jamaica-179 St<br>Парк: 3.12 км — Roy Wilkins Recreation Center (56.8 акрів)</div></div>`)[0];
+            var html_6970635607ff8ae22f0adaeb8ec70c5e = $(`<div id="html_6970635607ff8ae22f0adaeb8ec70c5e" style="width: 100.0%; height: 100.0%;"><div style='width:280px;font-size:13px'><b>#5 · ZIP 11411 (Queens)</b><br>Індекс: <b>269.0</b><br>Населення: 20,930<br>Метро: 4.52 км — Jamaica-179 St<br>Парк: 3.12 км — Roy Wilkins Recreation Center (56.8 акрів)</div></div>`)[0];
             
-                popup_651c0aea33bf8b663aeef5a45fda10ff.setContent(html_1f67726e415de0a40c9f45587f1c8be0);
+                popup_eeaa073affae073eb74585e2a4d58dce.setContent(html_6970635607ff8ae22f0adaeb8ec70c5e);
             
         
         
         
 
-        marker_c8b55b4722c9a04d45a4d582c5ce2a13.bindPopup(popup_651c0aea33bf8b663aeef5a45fda10ff)
+        marker_63acb572360f8d3e1ea899bc3cdeeb7a.bindPopup(popup_eeaa073affae073eb74585e2a4d58dce)
         ;
 
         
@@ -1255,7 +1255,7 @@
         
     
     
-            marker_c8b55b4722c9a04d45a4d582c5ce2a13.bindTooltip(
+            marker_63acb572360f8d3e1ea899bc3cdeeb7a.bindTooltip(
                 `<div>
                      #5 · ZIP 11411 | індекс 269.0
                  </div>`,
@@ -1266,7 +1266,7 @@
         
     
                 {
-                    const element = marker_c8b55b4722c9a04d45a4d582c5ce2a13.getElement();
+                    const element = marker_63acb572360f8d3e1ea899bc3cdeeb7a.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -1274,31 +1274,31 @@
                         element.style.marginTop = "";
                     }
                 }
-                marker_c8b55b4722c9a04d45a4d582c5ce2a13.setIcon(div_icon_4ac072898493586f5b9005df62d0ac8e);
+                marker_63acb572360f8d3e1ea899bc3cdeeb7a.setIcon(div_icon_17e365d63cd162a839789d9167076fbb);
             
     
-            feature_group_fef23c1539188a991d3391f2adcd6410.addTo(map_76bb0a7c275dd1dbb6b64c57d856ab7a);
+            feature_group_6ae6739f42870e637c2336cb23b1fd59.addTo(map_816d9b58311cc8ca48015631c7aae9ff);
         
     
-            var layer_control_954a6cc882ab9f2876e583ca1b1ec4e5_layers = {
+            var layer_control_cc154c0100ddc9c35fd95726d6073ef1_layers = {
                 base_layers : {
-                    "openstreetmap" : tile_layer_7213717dba3ac035b94a661324cc0dc7,
+                    "esriworldstreetmap" : tile_layer_f3eda157ea3bd5b8b9f4ff7e7f4b0100,
                 },
                 overlays :  {
-                    "\u041d\u0430\u0439\u0431\u043b\u0438\u0436\u0447\u0456 \u0441\u0442\u0430\u043d\u0446\u0456\u0457" : feature_group_127d483763448b0be0443e1769fa0d6c,
-                    "\u041d\u0430\u0439\u0431\u043b\u0438\u0436\u0447\u0456 \u043f\u0430\u0440\u043a\u0438" : feature_group_64b99060d283d7a83515bf80475c2ae9,
-                    "\u041f\u0440\u0456\u043e\u0440\u0438\u0442\u0435\u0442\u043d\u0456 ZIP-\u0437\u043e\u043d\u0438" : feature_group_fef23c1539188a991d3391f2adcd6410,
+                    "\u041d\u0430\u0439\u0431\u043b\u0438\u0436\u0447\u0456 \u0441\u0442\u0430\u043d\u0446\u0456\u0457" : feature_group_4e682337597a1a1763a82762b732b353,
+                    "\u041d\u0430\u0439\u0431\u043b\u0438\u0436\u0447\u0456 \u043f\u0430\u0440\u043a\u0438" : feature_group_bcdcd9b87309f0cb42ab10e14b5206fd,
+                    "\u041f\u0440\u0456\u043e\u0440\u0438\u0442\u0435\u0442\u043d\u0456 ZIP-\u0437\u043e\u043d\u0438" : feature_group_6ae6739f42870e637c2336cb23b1fd59,
                 },
             };
-            let layer_control_954a6cc882ab9f2876e583ca1b1ec4e5 = L.control.layers(
-                layer_control_954a6cc882ab9f2876e583ca1b1ec4e5_layers.base_layers,
-                layer_control_954a6cc882ab9f2876e583ca1b1ec4e5_layers.overlays,
+            let layer_control_cc154c0100ddc9c35fd95726d6073ef1 = L.control.layers(
+                layer_control_cc154c0100ddc9c35fd95726d6073ef1_layers.base_layers,
+                layer_control_cc154c0100ddc9c35fd95726d6073ef1_layers.overlays,
                 {
   "position": "topright",
   "collapsed": false,
   "autoZIndex": true,
 }
-            ).addTo(map_76bb0a7c275dd1dbb6b64c57d856ab7a);
+            ).addTo(map_816d9b58311cc8ca48015631c7aae9ff);
 
         
     
@@ -1334,7 +1334,7 @@
                     });
                     observer.observe(container);
                 }
-            })(map_76bb0a7c275dd1dbb6b64c57d856ab7a);
+            })(map_816d9b58311cc8ca48015631c7aae9ff);
         
 </script>
 </html>
